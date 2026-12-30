@@ -1,0 +1,6 @@
+{
+  "name": "The School of Science (SOS), Rajkot",
+  "description": "Building bright futures through quality education in State Board, NEET, JEE, and GUJCET since 2006 across Rajkot City and Khambhala campuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
